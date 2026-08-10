@@ -33,10 +33,7 @@
 
 ## 📊 Estatísticas do GitHub
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=BrunoCodds&show_icons=true&theme=default&hide_border=true" alt="Estatísticas do GitHub" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BrunoCodds&layout=compact&hide_border=true" alt="Linguagens mais usadas" height="165"/>
-</p>
+<p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=500&lines=Hello+World!;JavaScript+%26+TypeScript;Sempre+aprendendo+algo+novo;Vamos+trocar+uma+ideia%3F" alt="Typing SVG" /> </p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=BrunoCodds&hide_border=true" alt="Streak do GitHub" />
