@@ -31,10 +31,5 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" title="SQL" alt="SQL" width="40" height="40"/>&nbsp;
 </p>
 
-## 📊 Estatísticas do GitHub
 
 <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=500&lines=Hello+World!;JavaScript+%26+TypeScript;Sempre+aprendendo+algo+novo;Vamos+trocar+uma+ideia%3F" alt="Typing SVG" /> </p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BrunoCodds&hide_border=true" alt="Streak do GitHub" />
-</p>
