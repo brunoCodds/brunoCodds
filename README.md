@@ -1,8 +1,8 @@
 <h1 align="center">Olá, eu sou o Bruno 👋</h1>
-<h3 align="center">Desenvolvedor Full Stack</h3>
+<h3 align="center">Desenvolvedor</h3>
 
 <p align="center">
-  Construindo aplicações web do front ao back, com foco em código limpo e boas práticas.
+  Construindo aplicações web, desktop e mobile do front ao back, com foco em código limpo e boas práticas.
 </p>
 
 <div align="center">
